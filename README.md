@@ -1,5 +1,7 @@
 # US123 — Telemetry Decoder
 
+**[Acessar US123 Telemetry Decoder](https://leonardocamargorossato.github.io/ITA-US123-Telemetry-Decoder/)**
+
 Demonstrador acadêmico desenvolvido para a **Sprint 1 da CE-235 — Sistemas de Tempo Real**, no contexto do **Projeto SPRB-TR/BD — Time 2 (Segmento Ground)**.
 
 O projeto implementa uma prova de conceito para o fluxo **Time 1 → recepção da telemetria → parsing → validação → visualização → Time 2**, apoiando a atividade da US123 relacionada ao estudo e tratamento dos dados recebidos.
